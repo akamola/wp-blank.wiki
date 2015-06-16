@@ -5,3 +5,4 @@ Welcome to the wp-blank wiki!
 ## Releases
 
 * wp-blank 1.0
+* [[wp-blank 1.0.1|wp-blank-1.0.1]]
