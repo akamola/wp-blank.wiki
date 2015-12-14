@@ -2,6 +2,10 @@
 
 Welcome to the wp-blank wiki!
 
+## How To
+
+* [[start|… start your theme]]
+
 ## Releases
 
 * wp-blank 1.0
