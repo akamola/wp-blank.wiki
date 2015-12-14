@@ -4,7 +4,7 @@ Welcome to the wp-blank wiki!
 
 ## How To
 
-* [[start|… start your theme]]
+* [[… start your theme|start]]
 
 ## Releases
 
