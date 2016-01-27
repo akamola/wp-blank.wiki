@@ -12,3 +12,4 @@ Welcome to the wp-blank wiki!
 * [[wp-blank 1.0.1|wp-blank-1.0.1]]
 * [[wp-blank 1.0.2|wp-blank-1.0.2]]
 * [[wp-blank 1.0.3|wp-blank-1.0.3]]
+* [[wp-blank 1.1.0|wp-blank-1.1.0]]
