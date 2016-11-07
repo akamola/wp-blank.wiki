@@ -5,6 +5,7 @@ Welcome to the wp-blank wiki!
 ## How To
 
 * [[… start your theme|start]]
+* [[… Bootstrap-ify|bootstrap]]
 
 ## Releases
 
